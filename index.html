@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Rose Day Surprise</title>
+
+<style>
+body {
+  margin: 0;
+  background: linear-gradient(#ffdde1, #ee9ca7);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Arial', sans-serif;
+}
+
+img {
+  max-width: 90%;
+  max-height: 70%;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+h1 {
+  margin-top: 20px;
+  color: #8b0000;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<img id="photo" src="pic1.jpg">
+<h1 id="text">Happy Rose Day My Love 🌹</h1>
+
+<script>
+setTimeout(() => {
+  document.getElementById("photo").src = "pic2.jpg";
+  document.getElementById("text").innerHTML =
+  "Your Engineer Sb loves you sooo much ❤️";
+}, 5000);
+</script>
+
+</body>
+</html>
